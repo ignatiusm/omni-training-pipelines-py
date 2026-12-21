@@ -1,5 +1,5 @@
 entrypoints:
   scanpy: run.py
-  scanpy-prof: denet run run.py
+  scanpy-prof: denet run -- python3 run.py
   brisc: run-brisc.py
-  brisc-prof: denet run run-brisc.py
+  brisc-prof: denet run -- python3 run-brisc.py
